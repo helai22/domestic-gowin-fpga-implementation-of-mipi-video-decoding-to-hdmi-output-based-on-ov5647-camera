@@ -287,6 +287,8 @@ MIPI-CSI2-RX方案：高云官方硬核IP方案；
 
 国产高云FPGA实现MIPI视频解码转HDMI输出演示如下：
 
+[点击前往观看](https://live.csdn.net/v/embed/471679)
+
 # 6、工程源码
 
 工程代码如下：
@@ -446,6 +448,8 @@ Hardware required: 1. FPGA development board; 2. OV5647 camera; 3. HDMI cable; 4
 ## Gowin FPGA MIPI Video Decoding to HDMI Output Demo
 
 The demonstration of domestic Gowin FPGA MIPI video decoding to HDMI output is as follows:
+
+[Watch the video](https://live.csdn.net/v/embed/471679)
 
 # 6. Project Source
 
